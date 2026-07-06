@@ -1,0 +1,16 @@
+{
+  "name": "Uni Cleaner",
+  "description": "Clean the Uni",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://app.d-text-service.jp/*"],
+      "js": ["content-script.js"],
+      "css": ["content.css"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
